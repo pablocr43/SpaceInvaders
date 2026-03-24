@@ -201,13 +201,12 @@ class SpaceInvaders
         // Escudos (4 escudos)
         for (int i = 0; i < 4; i++)
         {
-            int escudoX = 6 + i * 12;
-            for (int y = 0; y < 3; y++)
+            int escudoX = 8 + i * 10; // también los separamos mejor
+            for (int y = 0; y < 2; y++)
             {
-                for (int x = 0; x < 5; x++)
+                for (int x = 0; x < 3; x++)
                 {
-                    if (!(y == 2 && (x == 1 || x == 3)))
-                        escudos.Add((escudoX + x, 15 + y, 4));
+                    escudos.Add((escudoX + x, 12 + y, 4));
                 }
             }
         }

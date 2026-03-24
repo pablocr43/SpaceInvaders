@@ -12,3 +12,4 @@ C:\Users\p.cascudo\Documents\SpaceInvaders\SpaceInvaders\obj\Debug\net8.0\refint
 C:\Users\p.cascudo\Documents\SpaceInvaders\SpaceInvaders\obj\Debug\net8.0\SpaceInvaders.pdb
 C:\Users\p.cascudo\Documents\SpaceInvaders\SpaceInvaders\obj\Debug\net8.0\SpaceInvaders.genruntimeconfig.cache
 C:\Users\p.cascudo\Documents\SpaceInvaders\SpaceInvaders\obj\Debug\net8.0\ref\SpaceInvaders.dll
+C:\Users\p.cascudo\Documents\SpaceInvaders\SpaceInvaders\obj\Debug\net8.0\SpaceInvaders.sourcelink.json
